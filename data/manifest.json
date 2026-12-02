@@ -1,0 +1,32 @@
+{
+  "cohorts": {
+    "main": {
+      "proteins": 592,
+      "residues": 269026,
+      "positive_residues": 2410
+    },
+    "reference_pool": {
+      "proteins": 5362,
+      "residues": 2387457,
+      "positive_residues": 20813
+    },
+    "development_pool": {
+      "proteins": 5362
+    },
+    "structural_inputs": {
+      "matrix_queries": 602,
+      "matrix_references": 5362,
+      "mapping_cutoff": 0.8,
+      "packaged_mappings": 1207
+    },
+    "homology40": {
+      "proteins": 1341,
+      "residues": 606951,
+      "positive_residues": 5439
+    }
+  },
+  "label_scope": "Active, binding, metal-binding and other supplied site annotations",
+  "residue_indexing": "Label array indices are zero-based; reported residue positions are one-based",
+  "reference_pool": "Reference columns of the supplied TM-score matrix",
+  "sequence_source": "UniProt-derived benchmark FASTA records"
+}

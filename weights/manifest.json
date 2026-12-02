@@ -1,0 +1,22 @@
+{
+  "checkpoints": [
+    {
+      "profile": "main_table",
+      "path": "weights/dualevo_main.ckpt",
+      "sha256": "c5e57470529e353e5f53bee8947f3f5aff3152143397a13fff9102e9258cbfc7",
+      "bytes": 5205531
+    },
+    {
+      "profile": "homology30",
+      "path": "weights/gtm_homology30.ckpt",
+      "sha256": "c9c31b3b82e152131fab767eb8b97f690c11f8d33777214ab40ab0b8aaa462fb",
+      "bytes": 332549
+    },
+    {
+      "profile": "homology40",
+      "path": "weights/gtm_homology40.ckpt",
+      "sha256": "5a35079c51131be8fc3a7a4cae4c586c433311e9e1fabd9c8ea1847d47f1c3d5",
+      "bytes": 332998
+    }
+  ]
+}

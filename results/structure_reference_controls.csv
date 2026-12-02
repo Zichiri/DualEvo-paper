@@ -1,0 +1,8 @@
+condition,reference_count,AUPR,AUPR_sd,AUC,AUC_sd,Precision,Precision_sd,Recall,Recall_sd,F1,F1_sd,reference_draws
+Neural predictor,0,0.7011,,0.9761,,0.7351,,0.6183,,0.6716,,1
+Full multi-template,5362,0.7433,,0.9801,,0.7680,,0.6759,,0.7190,,1
+Nearest template,5362,0.7407,,0.9793,,0.7627,,0.6842,,0.7213,,1
+Component representatives,4200,0.7390,,0.9798,,0.7705,,0.6701,,0.7168,,1
+Reference subset,100,0.6998,0.0009,0.9761,0.0001,0.7730,0.0017,0.5988,0.0025,0.6748,0.0011,3
+Reference subset,500,0.7044,0.0028,0.9767,0.0005,0.7692,0.0029,0.6097,0.0005,0.6802,0.0013,3
+Reference subset,1000,0.7102,0.0032,0.9772,0.0003,0.7679,0.0054,0.6207,0.0018,0.6865,0.0031,3

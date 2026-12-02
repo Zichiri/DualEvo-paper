@@ -1,0 +1,17 @@
+{
+  "profile": "main_table",
+  "configuration": {
+    "description": "DualEvo: publication main table, 30% identity benchmark",
+    "checkpoint": "weights/dualevo_main.ckpt",
+    "checkpoint_sha256": "c5e57470529e353e5f53bee8947f3f5aff3152143397a13fff9102e9258cbfc7",
+    "use_msa": true,
+    "structural_refinement": true,
+    "alpha_model": 0.8,
+    "tau": 0.8,
+    "classification_threshold": 0.20071260631084442
+  },
+  "proteins": 592,
+  "torch": "2.1.0+cu118",
+  "numpy": "1.23.5",
+  "site_indexing": "1-based"
+}

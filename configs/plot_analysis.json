@@ -1,0 +1,10 @@
+{
+  "description": "DualEvo prediction profile used for Top-k and individual-protein analyses",
+  "checkpoint": "weights/dualevo_main.ckpt",
+  "checkpoint_sha256": "c5e57470529e353e5f53bee8947f3f5aff3152143397a13fff9102e9258cbfc7",
+  "use_msa": true,
+  "structural_refinement": true,
+  "alpha_model": 0.64,
+  "tau": 0.8,
+  "classification_threshold": 0.1842522919178009
+}

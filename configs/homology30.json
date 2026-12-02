@@ -1,0 +1,10 @@
+{
+  "description": "Basic GTM checkpoint supplying the 30% homology-curve point",
+  "checkpoint": "weights/gtm_homology30.ckpt",
+  "checkpoint_sha256": "c9c31b3b82e152131fab767eb8b97f690c11f8d33777214ab40ab0b8aaa462fb",
+  "use_msa": false,
+  "structural_refinement": false,
+  "alpha_model": 1.0,
+  "tau": null,
+  "classification_threshold": 0.200713
+}

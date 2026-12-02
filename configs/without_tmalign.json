@@ -1,0 +1,10 @@
+{
+  "description": "DualEvo ablation without structural refinement",
+  "checkpoint": "weights/dualevo_main.ckpt",
+  "checkpoint_sha256": "c5e57470529e353e5f53bee8947f3f5aff3152143397a13fff9102e9258cbfc7",
+  "use_msa": true,
+  "structural_refinement": false,
+  "alpha_model": 1.0,
+  "tau": null,
+  "classification_threshold": 0.200713
+}
