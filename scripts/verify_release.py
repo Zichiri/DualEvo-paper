@@ -35,7 +35,7 @@ def main():
         assert path.is_file(),name
         assert hashlib.sha256(path.read_bytes()).hexdigest()==expected,name
         count+=1
-    for cohort in ['main','homology40']:
+    for cohort in ['main']:
         folder=ROOT/'data'/cohort
         ids=read_ids(folder/'query_ids.txt');sequences=fasta(folder/'query_sequences.fasta')
         labels=json.loads((folder/'query_labels.json').read_text())
@@ -75,7 +75,7 @@ def main():
                 Precision=precision_score(y,binary),Recall=recall_score(y,binary),F1=f1_score(y,binary))
     expected=json.loads((ROOT/'results/main_table_metrics.json').read_text())
     for key,value in actual.items():assert abs(value-expected[key])<1e-12,(key,value,expected[key])
-    for name in ['main_table','homology30','homology40']:
+    for name in ['main_table']:
         config=json.loads((ROOT/'configs'/f'{name}.json').read_text())
         model=GTM(use_msa=config['use_msa']).eval()
         try:state=torch.load(ROOT/config['checkpoint'],map_location='cpu',weights_only=True)
@@ -87,7 +87,7 @@ def main():
         assert logits.shape==(1,5) and torch.isfinite(logits).all()
     print(json.dumps(dict(files_verified=count,proteins=len(ids),residues=len(y),
         positive_residues=int(y.sum()),metrics=actual,all_structural_priors_match=True,
-        three_checkpoints_strict_load_and_finite_forward=True),indent=2))
+        checkpoint_strict_load_and_finite_forward=True),indent=2))
 
 
 if __name__=='__main__':main()

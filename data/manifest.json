@@ -18,11 +18,6 @@
       "matrix_references": 5362,
       "mapping_cutoff": 0.8,
       "packaged_mappings": 1207
-    },
-    "homology40": {
-      "proteins": 1341,
-      "residues": 606951,
-      "positive_residues": 5439
     }
   },
   "label_scope": "Active, binding, metal-binding and other supplied site annotations",

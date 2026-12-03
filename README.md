@@ -6,7 +6,7 @@ Sequences and Structures**.
 
 DualEvo combines a residue graph encoder, three MSA representations and
 structure-based annotation transfer. This repository provides the original
-publication network, three verified checkpoints, fixed inference profiles,
+publication network, its pretrained checkpoint, fixed inference profiles,
 benchmark sequences and residue labels, structural-reference inputs, and
 the principal reproducible results.
 
@@ -81,8 +81,6 @@ no mapped reference, `p_structure=0`, so the main profile returns
 | `main_table` | GTM with Q/M/W MSA inputs | Yes, model weight 0.8 | `data/main` |
 | `plot_analysis` | Same checkpoint | Yes, model weight 0.64 | `data/main` |
 | `without_tmalign` | Same checkpoint | No | `data/main` |
-| `homology30` | Basic GTM without MSA | No | `data/main` |
-| `homology40` | Basic GTM without MSA | No | `data/homology40` |
 
 For `plot_analysis`, `--top-k 3` also writes the top three candidate sites.
 Top-k selection does not alter probabilities or threshold-based predictions.
@@ -92,7 +90,7 @@ Nonstructural profiles do not require the three structural-reference arguments.
 configs/       Fixed checkpoint and inference settings
 data/          Benchmark sequences, labels, ID lists and structural inputs
 dualevo/       Original model, inference, input loading and fixed-cutoff evaluation
-weights/       Three verified publication checkpoints
+weights/       Pretrained DualEvo checkpoint and its checksum
 results/       Principal numerical results and main-table predictions
 scripts/       Released-artifact verification
 ```

@@ -18,7 +18,7 @@ RELEASE_ROOT = Path(__file__).resolve().parents[1]
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--profile", default="main_table", choices=(
-        "main_table", "plot_analysis", "without_tmalign", "homology30", "homology40"))
+        "main_table", "plot_analysis", "without_tmalign"))
     parser.add_argument("--ids", type=Path, required=True)
     parser.add_argument("--feature-root", type=Path, required=True)
     parser.add_argument("--tm-results", type=Path)

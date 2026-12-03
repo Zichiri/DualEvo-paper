@@ -21,42 +21,8 @@
       "Precision": 0.7350764676862358,
       "Recall": 0.6182572614107884,
       "F1": 0.6716249718278116
-    },
-    {
-      "profile": "plot_analysis",
-      "proteins": 592,
-      "residues": 269026,
-      "classification_threshold": 0.1842522919178009,
-      "AUPR": 0.7488908167834698,
-      "AUC": 0.9800981903885388,
-      "Precision": 0.7458464301751235,
-      "Recall": 0.6892116182572614,
-      "F1": 0.7164114729350873
-    },
-    {
-      "profile": "homology30",
-      "proteins": 592,
-      "residues": 269026,
-      "classification_threshold": 0.200713,
-      "AUPR": 0.6950077789885817,
-      "AUC": 0.9789527422035913,
-      "Precision": 0.6584564860426929,
-      "Recall": 0.6655601659751037,
-      "F1": 0.6619892695006191
-    },
-    {
-      "profile": "homology40",
-      "proteins": 1341,
-      "residues": 606951,
-      "classification_threshold": 0.5,
-      "AUPR": 0.8237923962284623,
-      "AUC": 0.9873776367857711,
-      "Precision": 0.8318267815850325,
-      "Recall": 0.7275234418091561,
-      "F1": 0.7761867398979991
     }
   ],
   "AUPR_definition": "pooled residue average_precision_score",
-  "classification": "fixed profile threshold, probability>=threshold",
-  "homology40": "Original network evaluation on the supplied 1341-query cohort"
+  "classification": "fixed profile threshold, probability>=threshold"
 }

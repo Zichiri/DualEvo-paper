@@ -7,9 +7,6 @@ The main benchmark has 592 proteins, 269026 residues and 2410 positive residues.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | main_table | 0.7433187296 | 0.9800926966 | 0.7680339463 | 0.6759336100 | 0.7190465681 |
 | without_tmalign | 0.7010595594 | 0.9761443222 | 0.7350764677 | 0.6182572614 | 0.6716249718 |
-| plot_analysis | 0.7488908168 | 0.9800981904 | 0.7458464302 | 0.6892116183 | 0.7164114729 |
-| homology30 | 0.6950077790 | 0.9789527422 | 0.6584564860 | 0.6655601660 | 0.6619892695 |
-| homology40 | 0.8237923962 | 0.9873776368 | 0.8318267816 | 0.7275234418 | 0.7761867399 |
 
 Machine-readable results: `results/verified_profiles.csv` and `.json`.
 Main-table metrics: `results/main_table_metrics.json`.

@@ -28,15 +28,9 @@ Use the supplied vectors to reproduce the reported metrics.
 The matrix is keyed by `test_ids` and `train_ids`. Mapping files are named
 `QUERY_REFERENCE.npz` and store 1-based query/reference residue indices
 `i_idx`/`j_idx`, with a `tm_score` weight. The matrix uses reference-length
-normalized TM scores. Only mappings meeting the released0.8 cutoff are
+normalized TM scores. Only mappings meeting the released 0.8 cutoff are
 packaged; lowering this cutoff requires additional mappings. Query ground
 truth and reference annotations are provided in separate JSON files.
-
-## 40% identity basic-GTM benchmark
-
-`data/homology40/query_ids.txt`, `query_sequences.fasta` and
-`query_labels.json` provide the 1341-query cohort for `homology40`. This profile
-uses ESMC, DSSP and distance features.
 
 ## Source and feature availability
 
